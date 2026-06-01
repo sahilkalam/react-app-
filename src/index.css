@@ -1,0 +1,14 @@
+/* 1. @import sabse upar hona chahiye */
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Paprika&family=Permanent+Marker&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&display=swap');
+/* 
+@tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+.box {
+
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
